@@ -1,3 +1,5 @@
+package com.example.tictactoe;
+
 public class TicTacToe {
 
     private final char[][] board;
