@@ -37,12 +37,12 @@ public class TicTacToeTest {
         game.set(0, 0, 'X');
         game.set(0, 1, 'O');
         game.set(0, 2, 'X');
-        game.set(1, 1, 'O');
-        game.set(1, 0, 'X');
         game.set(1, 2, 'O');
+        game.set(1, 0, 'X');
         game.set(2, 0, 'O');
-        game.set(2, 2, 'X');
-        game.set(2, 1, 'O');
+        game.set(1, 1, 'X');
+        game.set(2, 2, 'O');
+        game.set(2, 1, 'X'); // 滿盤且沒有三連線
         assertEquals("DRAW", game.evaluate());
     }
 
